@@ -1,9 +1,9 @@
 {
-  "version": "1.2.7",
-  "tag": "v1.2.7",
-  "patchPath": "ota/patch-v1.2.7.jwrpkg",
-  "patchSha256": "005f9e70e1f870dbd88e3c6855efeda561971b2fbd6166ab81bb47d9095c2dae",
-  "sizeKB": 602,
-  "builtAt": "2026-11-30T08:48:06.214Z",
-  "notes": "自动更新提速：客户端后台 OTA 检测缩短至每 1 分钟一次，页面闲置时自动静默刷新"
+  "version": "1.2.8",
+  "tag": "v1.2.8",
+  "patchPath": "ota/patch-v1.2.8.jwrpkg",
+  "patchSha256": "69c60f162e327a42a7ea2f819dfbda1f307ab1c24de6d50c73f16dbc73941916",
+  "sizeKB": 620.1,
+  "builtAt": "2026-11-30T11:00:10.626Z",
+  "notes": "学员详情页全新排版优化；新增高清学员课时信息卡JPG导出（含三套风格与微信复制）；筛选记忆不再保存临时搜索词"
 }
