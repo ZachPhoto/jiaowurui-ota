@@ -1,9 +1,9 @@
 {
-  "version": "1.2.5",
-  "tag": "v1.2.5",
-  "patchPath": "ota/patch-v1.2.5.jwrpkg",
-  "patchSha256": "51283fbd3e1d992943379def4ce62ac2cadc5350a9c4cefb6bc364e49ea9a153",
-  "sizeKB": 601.6,
-  "builtAt": "2026-11-28T02:27:22.233Z",
-  "notes": "第四期 UI/UX 进阶交互：课表实时冲突标红/底边调时长/右键菜单/快捷键、学员速览抽屉与按钮收敛、排课折叠与冲突顺延、智能补课推荐、Undo 撤销/筛选持久化/快捷视图/跨页全选、财务下钻与经营分析可视化"
+  "version": "1.2.6",
+  "tag": "v1.2.6",
+  "patchPath": "ota/patch-v1.2.6.jwrpkg",
+  "patchSha256": "d506ab937d4aaa06cf6b9f7c5aa68f602855a6ae8d5fa6b402b5aad45e6b0ecb",
+  "sizeKB": 601.7,
+  "builtAt": "2026-11-30T08:38:56.936Z",
+  "notes": "课节状态配色调整：未结课统一改为绿色、已结课统一改为灰色"
 }
