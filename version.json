@@ -1,9 +1,9 @@
 {
-  "version": "1.2.6",
-  "tag": "v1.2.6",
-  "patchPath": "ota/patch-v1.2.6.jwrpkg",
-  "patchSha256": "d506ab937d4aaa06cf6b9f7c5aa68f602855a6ae8d5fa6b402b5aad45e6b0ecb",
-  "sizeKB": 601.7,
-  "builtAt": "2026-11-30T08:38:56.936Z",
-  "notes": "课节状态配色调整：未结课统一改为绿色、已结课统一改为灰色"
+  "version": "1.2.7",
+  "tag": "v1.2.7",
+  "patchPath": "ota/patch-v1.2.7.jwrpkg",
+  "patchSha256": "005f9e70e1f870dbd88e3c6855efeda561971b2fbd6166ab81bb47d9095c2dae",
+  "sizeKB": 602,
+  "builtAt": "2026-11-30T08:48:06.214Z",
+  "notes": "自动更新提速：客户端后台 OTA 检测缩短至每 1 分钟一次，页面闲置时自动静默刷新"
 }
